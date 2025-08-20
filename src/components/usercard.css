@@ -1,0 +1,18 @@
+.div-container{
+    background-color:hsl(209, 80%, 14%);
+    color: blueviolet;
+    width: 400px;
+}
+
+.div-container h1{
+    font-size: 40px;
+    font-family: 'Lucida Sans';
+    font-style: italic;
+}
+#user-img{
+    height: 300px;
+    width: 300px;
+    border-radius: 60%;
+    object-fit: cover;
+    border-style: solid;
+}
